@@ -15,8 +15,8 @@ An unofficial custom Roll20 character sheet for Survival Horror Role-Play (SHRP)
 ## Installation Instructions
 
 1. Click the green **Code** button on this repository.
-2. Select **Download ZIP**.
-3. Extract the downloaded ZIP file.
+2. Select SHRP HTML and CSS files
+3. Then downloaded SHRP HTML and CSS files
 4. Log in to Roll20.
 5. Create a new game or open an existing game.
 6. Navigate to **Settings → Game Settings**.
